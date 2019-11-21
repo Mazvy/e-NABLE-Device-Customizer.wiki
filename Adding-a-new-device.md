@@ -106,3 +106,7 @@ Files for the device in order they will appear in the customizer.
 **presets** `object`
 
 Color presets for the device.
+
+### Uploading your device
+
+You can either submit a pull request or email me directly at enable@bymu.eu
