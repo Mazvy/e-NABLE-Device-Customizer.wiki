@@ -1,4 +1,4 @@
-If you want to add your own device to the customizer or want to contribute by "assembling" one in a 3D environment - it's fairly straightforward, just might take some time to "assemble" the pieces.
+If you want to add your own device to the customizer or want to contribute by "assembling" one in a 3D environment - everyone is welcome to join. The process is fairly straightforward, it just might take some time to "assemble" the pieces.
 
 ### Assembling the device
 
